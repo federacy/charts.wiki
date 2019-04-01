@@ -1,1 +1,1 @@
-Welcome to the charts wiki!
+Welcome this is hacked
